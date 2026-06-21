@@ -1,0 +1,8 @@
+{
+  "name": "RASTOO",
+  "description": "Do‘konlar, ishlab chiqaruvchilar va xizmat ko‘rsatuvchi bizneslar uchun zamonaviy katalog platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
